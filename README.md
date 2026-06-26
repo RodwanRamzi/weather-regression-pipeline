@@ -21,7 +21,7 @@ Here is the operational desktop application interface running alongside the stat
 ## 💻 Setup & Execution
 1. Clone the repository:
    ```bash
-   git clone 
+   git clone https://github.com/RodwanRamzi/weather-regression-pipeline
 
    cd weather-regression-pipeline
    ```
