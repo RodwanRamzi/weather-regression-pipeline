@@ -9,7 +9,7 @@ An end-to-end Machine Learning data pipeline built using Python, Scikit-Learn, a
 
 ## 🚀 Visual Demonstration & Validation
 
-Here is the operational dark-themed desktop application interface running alongside the statistical model validation outputs:
+Here is the operational desktop application interface running alongside the statistical model validation outputs:
 
 | Desktop Graphical User Interface (GUI) | Model Validation & Verification |
 | :---: | :---: |
